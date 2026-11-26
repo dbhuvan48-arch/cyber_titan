@@ -1,0 +1,6 @@
+{
+  "name": "NEMESIS-X",
+  "description": "Understanding Events That Have Never Been Seen Before — Open-world AI video intelligence platform with temporal, spatial, and semantic reasoning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
